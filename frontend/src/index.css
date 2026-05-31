@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+* {
+  font-family: 'Outfit', sans-serif;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+h1{
+  margin: 0;
+  padding: 0;
+}
+
+
+::-webkit-scrollbar {
+  display: none;
+}
+.active hr {
+  @apply block;
+}
+
+@media (max-width:740px) {
+  .active p {
+    @apply text-white bg-primary;
+  }
+
+}
